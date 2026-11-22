@@ -1,0 +1,8 @@
+789c606 Document heading verification
+7725cd5 Resolve merge conflict
+d7d440f Describe organizer landing page
+fa1065d Add setup documentation
+dfbe881 Add initial documentation
+af6ab90 Change heading text
+4da8471 Add blue CSS style to heading
+b7e3cd1 Add initial HTML file
