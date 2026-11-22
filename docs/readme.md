@@ -6,3 +6,9 @@ Mobile application for organizing events.
 
 - Create events
 - Manage participants
+
+## Setup Instructions
+
+Відкрийте src/index.html у браузері. Документацію збережено в docs. У Source Control перегляньте diff, додайте зміни до індексу й створіть коміт у тематичній гілці.
+
+Alternative path: revert to restore previous state.
